@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/zifu-memory",
+  "version": "0.1.0",
+  "description": "Zifu Memory: verifiable, replayable, scope-aware memory service for AI agents via MCP",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "zifu-memory",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
