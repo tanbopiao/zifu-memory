@@ -89,4 +89,4 @@ identity you only see `org`-level memories. Legacy data defaults to `org`.
 
 ## License
 
-Apache-2.0
+Dual-licensed: AGPL-3.0 (default) or commercial — see DUAL-LICENSE.md
