@@ -1,3 +1,5 @@
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/zifu-memory)
+
 <!-- mcp-name: io.github.tanbopiao/zifu-memory -->
 
 # 紫府 · Zifu Memory
