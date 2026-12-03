@@ -1,4 +1,6 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/zifu-memory)
+[![Zifu Memory PickAPlugin](https://pickaplugin.com/badge/zifu-memory.svg)](https://pickaplugin.com/p/zifu-memory)
+
 
 <!-- mcp-name: io.github.tanbopiao/zifu-memory -->
 
