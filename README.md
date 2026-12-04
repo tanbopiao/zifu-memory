@@ -6,6 +6,7 @@
 
 # 紫府 · Zifu Memory
 
+[![中文MCP工具目录](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu.svg)](https://tanbopiao.github.io/tanbopiao/) [![Chinese MCP Directory](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu-en.svg)](https://tanbopiao.github.io/tanbopiao/en.html)
 **Verifiable, replayable, scope-aware memory service for AI agents — via MCP.**
 
 Most agent memory systems are *editable notebooks*: an LLM pipeline rewrites
